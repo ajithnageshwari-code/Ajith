@@ -15,7 +15,7 @@ test('Valid login', async ({ page }) => {
 
 });
 
-test.beforeEach('Invalid password', async ({ page }) => {
+test('Invalid password', async ({ page }) => {
 
     const login = new LoginPage(page);
 
